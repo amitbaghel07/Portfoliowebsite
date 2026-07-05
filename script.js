@@ -114,7 +114,7 @@
     'Spring Boot Engineer',
     'REST API Architect',
     'Problem Solver',
-    'Open Source Enthusiast',
+    'Frontend Hobbyist',
   ];
 
   let roleIndex  = 0;
